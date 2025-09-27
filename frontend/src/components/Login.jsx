@@ -4,9 +4,12 @@ import { Link, useNavigate } from 'react-router-dom'
 
 // Database user มี 
 
-// User คนที่ 1 milet password 1234
-// User คนที่ 2 Lee password 1234
-// User คนที่ 3 fanta password 1234
+// User คนที่ 1 
+// milet password 1234
+// User คนที่ 2 
+// Lee password 1234
+// User คนที่ 3 
+// fanta password 1234
 
 // กำหนดโทนสีใหม่ (Mint-Orange)
 const PRIMARY_ORANGE = '#FF7F50'; // สีส้ม Coral 
